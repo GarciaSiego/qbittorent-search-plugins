@@ -20,7 +20,7 @@ from helpers import retrieve_url, download_file
 #others
 import re
 
-URL = "https://eztv.ag"
+URL = "https://eztvx.to"
 globalResponse=[]
 
 
@@ -101,12 +101,12 @@ class eztv(object):
     logging.debug("Class Initiated")
     name = "EZTV"
     supported_categories = {'tv': 'tv', 'all': 'all'}
-    url = 'https://eztv.ag/'
+    url = 'https://eztvx.to/'
 
     def search(self,what,cat='all'):
         logging.debug("Searching")
         query = what.replace('%20','-')
-        query = ('https://eztv.ag/search/' + query)
+        query = ('https://eztvx.to/search/' + query)
         eztvParser = eztvHtmlParser()
         eztvHtml = retrieve_url(query)
         eztvParser.feed(eztvHtml)
